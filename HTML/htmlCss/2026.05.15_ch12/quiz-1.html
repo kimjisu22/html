@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>연습문제 1</title>
+</head>
+<body>
+	<h2>4의 배수일까 아닐까</h2>
+	
+	<script>
+		let userNum = prompt('숫자를 입력하시오.')
+
+		if(userNum !== null) {
+			if(parseInt(userNum) % 4 === 0){
+				alert((userNum) + '는 4의 배수입니다.');
+			}else{
+				alert((userNum) + '는 4의 배수가 아닙니다.')
+			}
+			}
+			else{
+				console.log("취소를 눌러 종료됩니다.")
+			}
+		
+	</script>
+</body>
+</html>

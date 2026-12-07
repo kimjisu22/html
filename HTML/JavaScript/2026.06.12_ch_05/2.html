@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- 확인문제2 -->
+ <!-- for in - 인덱스값, for of- 요소 -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<script>
+    const max = (array)=>{
+        let output = array[0]
+        for(const i of array)
+            if(output < i)
+                output = i
+        return output
+    }
+    console.log(max([1,2,3,4]))
+</script>
+<body>
+    
+</body>
+</html>

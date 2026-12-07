@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<!-- 나머지 매개변수를 사용해서 최솟값 구하기 -->
+<script>
+    
+    function min(...items){
+        let output = [0]
+        for(const item of items){
+            if(output > item){
+                output = item
+            }
+        }
+        return output
+    }
+    const minArray=[1,2,3,4,5]
+    console.log(`${minArray}중에서`)
+    console.log(`최솟값=${min(minArray)}`)
+</script>
+<body>
+    
+</body>
+</html>

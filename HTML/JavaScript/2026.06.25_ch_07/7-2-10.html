@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<script>
+    document.addEventListener('DOMContentLoaded',()=>{
+        const output = document.querySelector('#output')
+        const radios = document.querySelectorAll('[name=pet]')
+
+        radios.forEach((radio)=>{
+            radio.addEventListener('change',(event)=>{
+                const current = event.currentTarget
+                if(current.checked){
+                    output.textContent=`좋아하는 동물은 ${current.value}`
+                }
+            })
+        })
+    })
+</script>
+<body>
+    <h3>#좋아하는 동물을 선택하시오</h3>
+    <input type="radio" name="pet" value="강아지">
+    <span>강아지</span>
+    <input type="radio" name="pet" value="고양이">
+    <span>햄스터</span>
+    <input>
+</body>
+</html>

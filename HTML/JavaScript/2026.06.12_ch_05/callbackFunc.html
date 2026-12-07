@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<script>
+    let num = [0,1,2,3,4,5,6,7,8,9]
+    // 짝수만 추출
+    num = num.filter(v=> v % 2 === 0)
+    // num = num.map(v => v * v)
+    num = num.map(v => v + 1)
+    // 출력
+    num.forEach(v => console.log(v))
+
+    // 결국 한줄로 만드는데
+    num.filter(v=> v % 2 === 0).map(v => v + 1).forEach(v => console.log(v))
+
+    // 보기쉽게 하면
+    num
+    .filter(v=> v % 2 === 0)
+    .map(v => v + 1) 
+    .forEach(v => console.log(v))
+</script>
+<body>
+    
+</body>
+</html>

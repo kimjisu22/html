@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <div id="container">
+        <img src = "D:/Jisu/HTML/images/dog.jpg" id="dog">
+    </div>
+    
+    <script>
+    const dog = document.getElementById("dog");
+    dog.addEventListener("mouseover",changeDog )
+    dog.addEventListener("mouseout", originDog)
+
+    function changeDog(){
+        dog.src = "D:/Jisu/HTML/images/dog2.jpg";
+    }
+    function originDog(){
+        dog.src = "D:/Jisu/HTML/images/dog.jpg";
+    }
+    </script>
+</body>
+</html>
